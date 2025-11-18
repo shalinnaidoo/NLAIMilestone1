@@ -1,0 +1,51 @@
+.env
+.env.local
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.DS_Store
+*.log
+*.sqlite
+*.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Data files (optional - uncomment if you don't want to commit data)
+# data/
+
+# Test files
+test_results.txt
+TEST_RESULTS_SUMMARY.md
+
+# Streamlit secrets
+.streamlit/secrets.toml
+

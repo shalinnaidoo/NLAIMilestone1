@@ -1,0 +1,755 @@
+{
+  "ids": [
+    "bandhan-elss-tax-saver-growth--D223-GR:nav:4403905",
+    "bandhan-elss-tax-saver-growth--D223-GR:risk:6045423",
+    "bandhan-elss-tax-saver-growth--D223-GR:minimum_sip:1185950",
+    "bandhan-elss-tax-saver-growth--D223-GR:minimum_lumpsum:9568626",
+    "bandhan-elss-tax-saver-growth--D223-GR:additional_lumpsum:4300429",
+    "bandhan-elss-tax-saver-growth--D223-GR:portfolio_turnover:3754985",
+    "bandhan-elss-tax-saver-growth--D223-GR:lock_in_period:4827725",
+    "bandhan-elss-tax-saver-growth--D223-GR:fund_objective:2542804",
+    "bandhan-elss-tax-saver-growth--D223-GR:top_holdings:5672349",
+    "bandhan-elss-tax-saver-growth--D223-GR:top_industry_exposure:9914170",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:4272888",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:1317427",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:2262083",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:2996229",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:3407583",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:2230395",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:7508339",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:8512958",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:6981016",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:3618553",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:8230822",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:7045758",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:5174706",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:473526",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:9864713",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:3972166",
+    "bandhan-elss-tax-saver-growth--D223-GR:faq:6525017",
+    "bandhan-flexi-cap-growth--D203-GR:nav:6698500",
+    "bandhan-flexi-cap-growth--D203-GR:risk:6045423",
+    "bandhan-flexi-cap-growth--D203-GR:minimum_sip:1022376",
+    "bandhan-flexi-cap-growth--D203-GR:minimum_lumpsum:6258493",
+    "bandhan-flexi-cap-growth--D203-GR:additional_lumpsum:9536541",
+    "bandhan-flexi-cap-growth--D203-GR:portfolio_turnover:7218038",
+    "bandhan-flexi-cap-growth--D203-GR:lock_in_period:1427205",
+    "bandhan-flexi-cap-growth--D203-GR:exit_load:549605",
+    "bandhan-flexi-cap-growth--D203-GR:fund_objective:4077814",
+    "bandhan-flexi-cap-growth--D203-GR:top_holdings:6433447",
+    "bandhan-flexi-cap-growth--D203-GR:top_industry_exposure:2344012",
+    "bandhan-flexi-cap-growth--D203-GR:faq:787761",
+    "bandhan-flexi-cap-growth--D203-GR:faq:9632872",
+    "bandhan-flexi-cap-growth--D203-GR:faq:9380434",
+    "bandhan-flexi-cap-growth--D203-GR:faq:3911234",
+    "bandhan-flexi-cap-growth--D203-GR:faq:3763366",
+    "bandhan-flexi-cap-growth--D203-GR:faq:6224850",
+    "bandhan-flexi-cap-growth--D203-GR:faq:673181",
+    "bandhan-flexi-cap-growth--D203-GR:faq:1734706",
+    "bandhan-flexi-cap-growth--D203-GR:faq:3762285",
+    "bandhan-flexi-cap-growth--D203-GR:faq:5543066",
+    "bandhan-flexi-cap-growth--D203-GR:faq:7332782",
+    "bandhan-flexi-cap-growth--D203-GR:faq:3006426",
+    "bandhan-flexi-cap-growth--D203-GR:faq:9709805",
+    "bandhan-flexi-cap-growth--D203-GR:faq:4172969",
+    "bandhan-flexi-cap-growth--D203-GR:faq:3788172",
+    "bandhan-flexi-cap-growth--D203-GR:faq:3601765",
+    "bandhan-flexi-cap-growth--D203-GR:faq:7921338",
+    "bandhan-large-cap-growth--D207-GR:nav:84262",
+    "bandhan-large-cap-growth--D207-GR:risk:6045423",
+    "bandhan-large-cap-growth--D207-GR:minimum_sip:1022376",
+    "bandhan-large-cap-growth--D207-GR:minimum_lumpsum:6258493",
+    "bandhan-large-cap-growth--D207-GR:additional_lumpsum:9536541",
+    "bandhan-large-cap-growth--D207-GR:portfolio_turnover:6219067",
+    "bandhan-large-cap-growth--D207-GR:lock_in_period:1427205",
+    "bandhan-large-cap-growth--D207-GR:exit_load:3611153",
+    "bandhan-large-cap-growth--D207-GR:fund_objective:6293844",
+    "bandhan-large-cap-growth--D207-GR:top_holdings:8869244",
+    "bandhan-large-cap-growth--D207-GR:top_industry_exposure:9996415",
+    "bandhan-large-cap-growth--D207-GR:faq:9095115",
+    "bandhan-large-cap-growth--D207-GR:faq:745954",
+    "bandhan-large-cap-growth--D207-GR:faq:983656",
+    "bandhan-large-cap-growth--D207-GR:faq:5483515",
+    "bandhan-large-cap-growth--D207-GR:faq:7085516",
+    "bandhan-large-cap-growth--D207-GR:faq:4010476",
+    "bandhan-large-cap-growth--D207-GR:faq:5856030",
+    "bandhan-large-cap-growth--D207-GR:faq:7121062",
+    "bandhan-large-cap-growth--D207-GR:faq:8287815",
+    "bandhan-large-cap-growth--D207-GR:faq:7270691",
+    "bandhan-large-cap-growth--D207-GR:faq:1839019",
+    "bandhan-large-cap-growth--D207-GR:faq:5519708",
+    "bandhan-large-cap-growth--D207-GR:faq:2886919",
+    "bandhan-large-cap-growth--D207-GR:faq:2171692",
+    "bandhan-large-cap-growth--D207-GR:faq:5424276",
+    "bandhan-large-cap-growth--D207-GR:faq:9070546",
+    "bandhan-large-cap-growth--D207-GR:faq:8430862"
+  ],
+  "texts": [
+    "Bandhan ELSS Tax Saver Growth Direct Plan — NAV: ₹180.8920.",
+    "Risk: Very High Risk.",
+    "Minimum SIP: ₹500.",
+    "Minimum lumpsum: ₹500.",
+    "Additional lumpsum: ₹500.",
+    "Portfolio turnover: 34%.",
+    "Lock-in period: 3Y.",
+    "Fund objective: The fund is an Equity Linked Savings Scheme (ELSS) that aims to generate longterm capital growth from a diversified equity portfolio and enables investors to avail of a deduction from total income, as permitted under the Income Tax Act, 1961.",
+    "Top holdings: HDFC Bank Ltd 7.8%; Reliance Industries Ltd 6.8%; ICICI Bank Ltd 4.7%; Triparty Repo Trp_031125 4.4%; Kotak Mahindra Bank Ltd 4.1%; Tata Consultancy Services Ltd 4.0%; Axis Bank Ltd 3.2%; State Bank of India 3.1%; Infosys Ltd 2.9%; Hero MotoCorp Ltd 2.5%.",
+    "Top industry exposure: Financial Services 33.3%; Consumer Cyclical 10.5%; Technology 10.5%; Consumer Defensive 8.8%; Basic Materials 7.8%.",
+    "Q: How to invest in Bandhan ELSS Tax Saver Growth Direct Plan? A: Kuvera makes mutual fund investments simpler and faster. To invest in Bandhan ELSS Tax Saver Growth Direct Plan, login to Kuvera and search for Bandhan ELSS Tax Saver Growth Direct Plan. You can also go to \"Invest\", select \"All Mutual Funds\" and scroll to Bandhan ELSS Tax Saver Growth Direct Plan. Click on this to check details on the fund's performance and fundamentals. Depending on your risk appetite and investment objective, select either the Monthly SIP or One time (Lump sum investment) option and complete the investment process.",
+    "Q: What kind of returns has Bandhan ELSS Tax Saver Growth Direct Plan provided? A: Bandhan ELSS Tax Saver Growth Direct Plan has given 8.6% over the last 1 year , 16.8% over the last 3 years , 23.3% over the last 5 years and 17.7% since its inception.",
+    "Q: What is the minimum SIP amount of Bandhan ELSS Tax Saver Growth Direct Plan? A: Minimum SIP amount required for Bandhan ELSS Tax Saver Growth Direct Plan is INR 500.",
+    "Q: What is the minimum lump sum amount required to invest in Bandhan ELSS Tax Saver Growth Direct Plan? A: Minimum lump sum amount required for Bandhan ELSS Tax Saver Growth Direct Plan is INR 500.",
+    "Q: How to start Bandhan ELSS Tax Saver Growth Direct Plan SIP online? A: Create an account on Kuvera to invest in over 5000 direct mutual funds from the leading AMCs in India. To start an SIP for Bandhan ELSS Tax Saver Growth Direct Plan online, follow the steps given below: Step 1: Login to Kuvera and click on Invest and then select Mutual Funds. Step 2: Search by name, or scroll to Bandhan ELSS Tax Saver Growth Direct Plan and click on it. Step 3: Choose Monthly SIP and enter the SIP amount and date for every month. Step 4: Complete the fund transfer and you are done! You can explore SIP, STP and SWP tabs in your cart to see all the funds that have existing SIPs.",
+    "Q: How to redeem Bandhan ELSS Tax Saver Growth Direct Plan? A: Redeeming mutual funds on Kuvera is fast and hassle-free. To redeem Bandhan ELSS Tax Saver Growth Direct Plan, just go to your portfolio on the Kuvera app or website, click on the \"Redeem\" option under Bandhan ELSS Tax Saver Growth Direct Plan, enter your desired amount, or check the \"Yes\" next to Redeem all units if you want to redeem your entire holding.",
+    "Q: Can I invest in SIP and Lump sum of Bandhan ELSS Tax Saver Growth Direct Plan IDCW? A: Yes, you can invest in Bandhan ELSS Tax Saver Growth Direct Plan IDCW on Kuvera through SIP and Lump sum options. Follow these steps to get started : On Kuvera app : Step 1: Login and click on Invest and All Mutual Funds. Step 2: Click on Filter, select \"Plan\" type as \"Dividend\". You will see the IDCW plans. Step 3: Select Bandhan ELSS Tax Saver Growth Direct Plan and choose Monthly SIP or One Time investment options. On Kuvera website Step 1: Login and click on Invest on the home screen, select Mutual Funds. Step 2:Turn the toggle from \"Growth\" to \"Dividend\" and you will see the results of all the IDCW plans. Step 3: Select Bandhan ELSS Tax Saver Growth Direct Plan and choose Monthly SIP or One Time (Lump sum) investment options.",
+    "Q: What is the expense ratio of Bandhan ELSS Tax Saver Growth Direct Plan? A: Expense ratio is the amount (in percentage) which is charged by the mutual fund as a fee for managing your investment. Expense ratio of Bandhan ELSS Tax Saver Growth Direct Plan is 0.65% as on 16/11/2025.",
+    "Q: What is the NAV of Bandhan ELSS Tax Saver Growth Direct Plan? A: NAV is the market value of the securities/assets held by the mutual fund divided by the total number of units issued by it. In simple terms, it is the price of a unit of the mutual fund. NAV of Bandhan ELSS Tax Saver Growth Direct Plan is INR 180.83 as on 14/11/2025.",
+    "Q: What is the total asset under management of Bandhan ELSS Tax Saver Growth Direct Plan? A: Bandhan ELSS Tax Saver Growth Direct Plan has assets under management worth INR 7215 Cr.",
+    "Q: What is risk category of the Bandhan ELSS Tax Saver Growth Direct Plan? A: As per SEBI regulations, all mutual funds should indicate the level of risk involved with investing in the mutual fund. There are five levels of risk (a) Low: Principal at low risk, (b) Moderately Low: Principal at moderately low risk, (c) Moderate: Principal at moderate risk, (d) Moderately High: Principal at moderately high risk, (e) High: Principal at high risk. Risk category of Bandhan ELSS Tax Saver Growth Direct Plan is Very High Risk.",
+    "Q: What are the top holdings of Bandhan ELSS Tax Saver Growth Direct Plan? A: The top 10 holdings of the Bandhan ELSS Tax Saver Growth Direct Plan as on 16/11/2025 are HDFC Bank Ltd at 7.80% , Reliance Industries Ltd at 6.80% , ICICI Bank Ltd at 4.66% , Triparty Repo Trp_031125 at 4.38% , Kotak Mahindra Bank Ltd at 4.08% , Tata Consultancy Services Ltd at 4.03% , Axis Bank Ltd at 3.25% , State Bank of India at 3.10% , Infosys Ltd at 2.88% , Hero MotoCorp Ltd at 2.50% .",
+    "Q: How will the gains from the Bandhan ELSS Tax Saver Growth Direct Plan be taxed? A: Bandhan ELSS Tax Saver Growth Direct Plan is an equity mutual fund and the capital gains made from it are taxed at the rate of 10% for long term gains (if you hold your units for 1 year or more) and at the rate of 15% for short terms gains (if you hold your units for less than a year).",
+    "Q: What is the investment objective of Bandhan ELSS Tax Saver Growth Direct Plan? A: Investment objective of the Bandhan ELSS Tax Saver Growth Direct Plan: The fund is an Equity Linked Savings Scheme (ELSS) that aims to generate longterm capital growth from a diversified equity portfolio and enables investors to avail of a deduction from total income, as permitted under the Income Tax Act, 1961.",
+    "Q: What is the category of the Bandhan ELSS Tax Saver Growth Direct Plan? A: The category of the Bandhan ELSS Tax Saver Growth Direct Plan is ELSS.",
+    "Q: Who is the fund manager of Bandhan ELSS Tax Saver Growth Direct Plan? A: Bandhan ELSS Tax Saver Growth Direct Plan is managed by Daylynn Pinto , Ritika Behera and Gaurav Satra as on 16/11/2025.",
+    "Q: What is the exit load for Bandhan ELSS Tax Saver Growth Direct Plan? A: Exit load is the fee/penalty which some of the mutual funds charge in case an investor decides to sell his/her mutual fund units within the exit load window. Exit load for Bandhan ELSS Tax Saver Growth Direct Plan is No exit load.",
+    "Bandhan Flexi Cap Growth Direct Plan — NAV: ₹235.9280.",
+    "Risk: Very High Risk.",
+    "Minimum SIP: ₹100.",
+    "Minimum lumpsum: ₹1,000.",
+    "Additional lumpsum: ₹1,000.",
+    "Portfolio turnover: 114%.",
+    "Lock-in period: -.",
+    "Exit load: • 1% for redemption within 365 days.",
+    "Fund objective: The Scheme shall seek to generate long-term capital growth by investing in a diversified portfolio of equity and equity related instruments across market capitalization – large cap, mid cap and small cap, fixed income securities and Money Market Instruments.",
+    "Top holdings: HDFC Bank Ltd 7.4%; ICICI Bank Ltd 7.0%; Infosys Ltd 4.8%; Reliance Industries Ltd 4.1%; Tata Consultancy Services Ltd 3.9%; State Bank of India 3.6%; Kotak Mahindra Bank Ltd 3.2%; Sun Pharmaceuticals Industries Ltd 2.8%; Triparty Repo Trp_031125 2.3%; NTPC Ltd 2.2%.",
+    "Top industry exposure: Financial Services 33.8%; Consumer Cyclical 12.6%; Technology 11.4%; Basic Materials 8.0%; Consumer Defensive 7.4%.",
+    "Q: How to invest in Bandhan Flexi Cap Growth Direct Plan? A: Kuvera makes mutual fund investments simpler and faster. To invest in Bandhan Flexi Cap Growth Direct Plan, login to Kuvera and search for Bandhan Flexi Cap Growth Direct Plan. You can also go to \"Invest\", select \"All Mutual Funds\" and scroll to Bandhan Flexi Cap Growth Direct Plan. Click on this to check details on the fund's performance and fundamentals. Depending on your risk appetite and investment objective, select either the Monthly SIP or One time (Lump sum investment) option and complete the investment process.",
+    "Q: What kind of returns has Bandhan Flexi Cap Growth Direct Plan provided? A: Bandhan Flexi Cap Growth Direct Plan has given 11.1% over the last 1 year , 16.3% over the last 3 years , 18.4% over the last 5 years and 14.7% since its inception.",
+    "Q: What is the minimum SIP amount of Bandhan Flexi Cap Growth Direct Plan? A: Minimum SIP amount required for Bandhan Flexi Cap Growth Direct Plan is INR 100.",
+    "Q: What is the minimum lump sum amount required to invest in Bandhan Flexi Cap Growth Direct Plan? A: Minimum lump sum amount required for Bandhan Flexi Cap Growth Direct Plan is INR 1000.",
+    "Q: How to start Bandhan Flexi Cap Growth Direct Plan SIP online? A: Create an account on Kuvera to invest in over 5000 direct mutual funds from the leading AMCs in India. To start an SIP for Bandhan Flexi Cap Growth Direct Plan online, follow the steps given below: Step 1: Login to Kuvera and click on Invest and then select Mutual Funds. Step 2: Search by name, or scroll to Bandhan Flexi Cap Growth Direct Plan and click on it. Step 3: Choose Monthly SIP and enter the SIP amount and date for every month. Step 4: Complete the fund transfer and you are done! You can explore SIP, STP and SWP tabs in your cart to see all the funds that have existing SIPs.",
+    "Q: How to redeem Bandhan Flexi Cap Growth Direct Plan? A: Redeeming mutual funds on Kuvera is fast and hassle-free. To redeem Bandhan Flexi Cap Growth Direct Plan, just go to your portfolio on the Kuvera app or website, click on the \"Redeem\" option under Bandhan Flexi Cap Growth Direct Plan, enter your desired amount, or check the \"Yes\" next to Redeem all units if you want to redeem your entire holding.",
+    "Q: Can I invest in SIP and Lump sum of Bandhan Flexi Cap Growth Direct Plan IDCW? A: Yes, you can invest in Bandhan Flexi Cap Growth Direct Plan IDCW on Kuvera through SIP and Lump sum options. Follow these steps to get started : On Kuvera app : Step 1: Login and click on Invest and All Mutual Funds. Step 2: Click on Filter, select \"Plan\" type as \"Dividend\". You will see the IDCW plans. Step 3: Select Bandhan Flexi Cap Growth Direct Plan and choose Monthly SIP or One Time investment options. On Kuvera website Step 1: Login and click on Invest on the home screen, select Mutual Funds. Step 2:Turn the toggle from \"Growth\" to \"Dividend\" and you will see the results of all the IDCW plans. Step 3: Select Bandhan Flexi Cap Growth Direct Plan and choose Monthly SIP or One Time (Lump sum) investment options.",
+    "Q: What is the expense ratio of Bandhan Flexi Cap Growth Direct Plan? A: Expense ratio is the amount (in percentage) which is charged by the mutual fund as a fee for managing your investment. Expense ratio of Bandhan Flexi Cap Growth Direct Plan is 1.14% as on 16/11/2025.",
+    "Q: What is the NAV of Bandhan Flexi Cap Growth Direct Plan? A: NAV is the market value of the securities/assets held by the mutual fund divided by the total number of units issued by it. In simple terms, it is the price of a unit of the mutual fund. NAV of Bandhan Flexi Cap Growth Direct Plan is INR 235.92 as on 14/11/2025.",
+    "Q: What is the total asset under management of Bandhan Flexi Cap Growth Direct Plan? A: Bandhan Flexi Cap Growth Direct Plan has assets under management worth INR 7645 Cr.",
+    "Q: What is risk category of the Bandhan Flexi Cap Growth Direct Plan? A: As per SEBI regulations, all mutual funds should indicate the level of risk involved with investing in the mutual fund. There are five levels of risk (a) Low: Principal at low risk, (b) Moderately Low: Principal at moderately low risk, (c) Moderate: Principal at moderate risk, (d) Moderately High: Principal at moderately high risk, (e) High: Principal at high risk. Risk category of Bandhan Flexi Cap Growth Direct Plan is Very High Risk.",
+    "Q: What are the top holdings of Bandhan Flexi Cap Growth Direct Plan? A: The top 10 holdings of the Bandhan Flexi Cap Growth Direct Plan as on 16/11/2025 are HDFC Bank Ltd at 7.36% , ICICI Bank Ltd at 7.04% , Infosys Ltd at 4.85% , Reliance Industries Ltd at 4.08% , Tata Consultancy Services Ltd at 3.88% , State Bank of India at 3.58% , Kotak Mahindra Bank Ltd at 3.16% , Sun Pharmaceuticals Industries Ltd at 2.76% , Triparty Repo Trp_031125 at 2.29% , NTPC Ltd at 2.20% .",
+    "Q: How will the gains from the Bandhan Flexi Cap Growth Direct Plan be taxed? A: Bandhan Flexi Cap Growth Direct Plan is an equity mutual fund and the capital gains made from it are taxed at the rate of 10% for long term gains (if you hold your units for 1 year or more) and at the rate of 15% for short terms gains (if you hold your units for less than a year).",
+    "Q: What is the investment objective of Bandhan Flexi Cap Growth Direct Plan? A: Investment objective of the Bandhan Flexi Cap Growth Direct Plan: The Scheme shall seek to generate long-term capital growth by investing in a diversified portfolio of equity and equity related instruments across market capitalization – large cap, mid cap and small cap, fixed income securities and Money Market Instruments.",
+    "Q: What is the category of the Bandhan Flexi Cap Growth Direct Plan? A: The category of the Bandhan Flexi Cap Growth Direct Plan is Flexi Cap Fund.",
+    "Q: Who is the fund manager of Bandhan Flexi Cap Growth Direct Plan? A: Bandhan Flexi Cap Growth Direct Plan is managed by Manish Gunwani , Viraj Kulkarni and Ritika Behera as on 16/11/2025.",
+    "Q: What is the exit load for Bandhan Flexi Cap Growth Direct Plan? A: Exit load is the fee/penalty which some of the mutual funds charge in case an investor decides to sell his/her mutual fund units within the exit load window. Exit load for Bandhan Flexi Cap Growth Direct Plan is • 1% for redemption within 365 days",
+    "Bandhan Large Cap Growth Direct Plan — NAV: ₹92.1580.",
+    "Risk: Very High Risk.",
+    "Minimum SIP: ₹100.",
+    "Minimum lumpsum: ₹1,000.",
+    "Additional lumpsum: ₹1,000.",
+    "Portfolio turnover: 90%.",
+    "Lock-in period: -.",
+    "Exit load: • 0.5% for redemption within 30 days.",
+    "Fund objective: The investment objective of the Scheme is to seek to generate capital growth from predominantly investing in large cap stocks.",
+    "Top holdings: HDFC Bank Ltd 9.2%; Reliance Industries Ltd 7.4%; ICICI Bank Ltd 6.8%; Infosys Ltd 3.7%; NTPC Ltd 3.5%; Larsen & Toubro Ltd 3.3%; Axis Bank Ltd 3.1%; Eternal Ltd 3.1%; State Bank of India 3.1%; Mahindra & Mahindra Ltd 3.0%.",
+    "Top industry exposure: Financial Services 29.3%; Consumer Cyclical 13.6%; Technology 11.8%; Industrials 8.0%; Basic Materials 7.5%.",
+    "Q: How to invest in Bandhan Large Cap Growth Direct Plan? A: Kuvera makes mutual fund investments simpler and faster. To invest in Bandhan Large Cap Growth Direct Plan, login to Kuvera and search for Bandhan Large Cap Growth Direct Plan. You can also go to \"Invest\", select \"All Mutual Funds\" and scroll to Bandhan Large Cap Growth Direct Plan. Click on this to check details on the fund's performance and fundamentals. Depending on your risk appetite and investment objective, select either the Monthly SIP or One time (Lump sum investment) option and complete the investment process.",
+    "Q: What kind of returns has Bandhan Large Cap Growth Direct Plan provided? A: Bandhan Large Cap Growth Direct Plan has given 11.2% over the last 1 year , 17.9% over the last 3 years , 18.4% over the last 5 years and 13.9% since its inception.",
+    "Q: What is the minimum SIP amount of Bandhan Large Cap Growth Direct Plan? A: Minimum SIP amount required for Bandhan Large Cap Growth Direct Plan is INR 100.",
+    "Q: What is the minimum lump sum amount required to invest in Bandhan Large Cap Growth Direct Plan? A: Minimum lump sum amount required for Bandhan Large Cap Growth Direct Plan is INR 1000.",
+    "Q: How to start Bandhan Large Cap Growth Direct Plan SIP online? A: Create an account on Kuvera to invest in over 5000 direct mutual funds from the leading AMCs in India. To start an SIP for Bandhan Large Cap Growth Direct Plan online, follow the steps given below: Step 1: Login to Kuvera and click on Invest and then select Mutual Funds. Step 2: Search by name, or scroll to Bandhan Large Cap Growth Direct Plan and click on it. Step 3: Choose Monthly SIP and enter the SIP amount and date for every month. Step 4: Complete the fund transfer and you are done! You can explore SIP, STP and SWP tabs in your cart to see all the funds that have existing SIPs.",
+    "Q: How to redeem Bandhan Large Cap Growth Direct Plan? A: Redeeming mutual funds on Kuvera is fast and hassle-free. To redeem Bandhan Large Cap Growth Direct Plan, just go to your portfolio on the Kuvera app or website, click on the \"Redeem\" option under Bandhan Large Cap Growth Direct Plan, enter your desired amount, or check the \"Yes\" next to Redeem all units if you want to redeem your entire holding.",
+    "Q: Can I invest in SIP and Lump sum of Bandhan Large Cap Growth Direct Plan IDCW? A: Yes, you can invest in Bandhan Large Cap Growth Direct Plan IDCW on Kuvera through SIP and Lump sum options. Follow these steps to get started : On Kuvera app : Step 1: Login and click on Invest and All Mutual Funds. Step 2: Click on Filter, select \"Plan\" type as \"Dividend\". You will see the IDCW plans. Step 3: Select Bandhan Large Cap Growth Direct Plan and choose Monthly SIP or One Time investment options. On Kuvera website Step 1: Login and click on Invest on the home screen, select Mutual Funds. Step 2:Turn the toggle from \"Growth\" to \"Dividend\" and you will see the results of all the IDCW plans. Step 3: Select Bandhan Large Cap Growth Direct Plan and choose Monthly SIP or One Time (Lump sum) investment options.",
+    "Q: What is the expense ratio of Bandhan Large Cap Growth Direct Plan? A: Expense ratio is the amount (in percentage) which is charged by the mutual fund as a fee for managing your investment. Expense ratio of Bandhan Large Cap Growth Direct Plan is 0.87% as on 16/11/2025.",
+    "Q: What is the NAV of Bandhan Large Cap Growth Direct Plan? A: NAV is the market value of the securities/assets held by the mutual fund divided by the total number of units issued by it. In simple terms, it is the price of a unit of the mutual fund. NAV of Bandhan Large Cap Growth Direct Plan is INR 92.12 as on 14/11/2025.",
+    "Q: What is the total asset under management of Bandhan Large Cap Growth Direct Plan? A: Bandhan Large Cap Growth Direct Plan has assets under management worth INR 2017 Cr.",
+    "Q: What is risk category of the Bandhan Large Cap Growth Direct Plan? A: As per SEBI regulations, all mutual funds should indicate the level of risk involved with investing in the mutual fund. There are five levels of risk (a) Low: Principal at low risk, (b) Moderately Low: Principal at moderately low risk, (c) Moderate: Principal at moderate risk, (d) Moderately High: Principal at moderately high risk, (e) High: Principal at high risk. Risk category of Bandhan Large Cap Growth Direct Plan is Very High Risk.",
+    "Q: What are the top holdings of Bandhan Large Cap Growth Direct Plan? A: The top 10 holdings of the Bandhan Large Cap Growth Direct Plan as on 16/11/2025 are HDFC Bank Ltd at 9.16% , Reliance Industries Ltd at 7.44% , ICICI Bank Ltd at 6.81% , Infosys Ltd at 3.68% , NTPC Ltd at 3.48% , Larsen & Toubro Ltd at 3.28% , Axis Bank Ltd at 3.10% , Eternal Ltd at 3.08% , State Bank of India at 3.06% , Mahindra & Mahindra Ltd at 2.95% .",
+    "Q: How will the gains from the Bandhan Large Cap Growth Direct Plan be taxed? A: Bandhan Large Cap Growth Direct Plan is an equity mutual fund and the capital gains made from it are taxed at the rate of 10% for long term gains (if you hold your units for 1 year or more) and at the rate of 15% for short terms gains (if you hold your units for less than a year).",
+    "Q: What is the investment objective of Bandhan Large Cap Growth Direct Plan? A: Investment objective of the Bandhan Large Cap Growth Direct Plan: The investment objective of the Scheme is to seek to generate capital growth from predominantly investing in large cap stocks.",
+    "Q: What is the category of the Bandhan Large Cap Growth Direct Plan? A: The category of the Bandhan Large Cap Growth Direct Plan is Large Cap Fund.",
+    "Q: Who is the fund manager of Bandhan Large Cap Growth Direct Plan? A: Bandhan Large Cap Growth Direct Plan is managed by Manish Gunwani , Prateek Poddar and Ritika Behera as on 16/11/2025.",
+    "Q: What is the exit load for Bandhan Large Cap Growth Direct Plan? A: Exit load is the fee/penalty which some of the mutual funds charge in case an investor decides to sell his/her mutual fund units within the exit load window. Exit load for Bandhan Large Cap Growth Direct Plan is • 0.5% for redemption within 30 days"
+  ],
+  "metas": [
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "nav",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "risk",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "minimum_sip",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "minimum_lumpsum",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "additional_lumpsum",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "portfolio_turnover",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "lock_in_period",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "fund_objective",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "top_holdings",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "top_industry_exposure",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-elss-tax-saver-growth--D223-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-elss-tax-saver-growth--D223-GR",
+      "fetched_at": "2025-11-16T10:47:35.721208+00:00",
+      "content_hash": "0b1b470ca3e34f2e4d5bc0422b00e6c974a209034b75d513fc8ca56f3db460a6"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "nav",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "risk",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "minimum_sip",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "minimum_lumpsum",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "additional_lumpsum",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "portfolio_turnover",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "lock_in_period",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "exit_load",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "fund_objective",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "top_holdings",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "top_industry_exposure",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-flexi-cap-growth--D203-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-flexi-cap-growth--D203-GR",
+      "fetched_at": "2025-11-16T10:46:07.914741+00:00",
+      "content_hash": "ec8d47f30e52a6872570a0bf0ced2088eb4d581ba791583af3b104545edb75e3"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "nav",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "risk",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "minimum_sip",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "minimum_lumpsum",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "additional_lumpsum",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "portfolio_turnover",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "lock_in_period",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "exit_load",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "fund_objective",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "top_holdings",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "top_industry_exposure",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    },
+    {
+      "slug": "bandhan-large-cap-growth--D207-GR",
+      "field": "faq",
+      "source_url": "https://kuvera.in/mutual-funds/fund/bandhan-large-cap-growth--D207-GR",
+      "fetched_at": "2025-11-16T08:51:08.215785+00:00",
+      "content_hash": "d3f72c5c4894049b762e1c90ced5643f381479268e8d0fed3c9b1cf85652d149"
+    }
+  ]
+}

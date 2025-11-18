@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mutual Fund FAQs (Facts-only)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="hero-card">
+      <h1 class="title">Facts-Only MF FAQ Assistant</h1>
+      <p class="subtitle">Ask factual questions about mutual fund schemes</p>
+
+      <div class="notice">
+        <strong>Facts-only. No investment advice.</strong>
+        <p>This assistant provides factual information from verified AMC, SEBI, and AMFI sources. It does not provide investment advice or recommendations.</p>
+      </div>
+
+      <div class="examples-panel">
+        <h2 class="panel-title">Example Questions:</h2>
+        <div class="example-list">
+          <button class="example-item" data-q="What is the minimum SIP amount for Bandhan Flexi Cap Growth Direct Plan?">What is the minimum SIP amount for Bandhan Flexi Cap Growth Direct Plan?</button>
+          <button class="example-item" data-q="What is the lock-in period for ELSS schemes?">What is the lock-in period for ELSS schemes?</button>
+          <button class="example-item" data-q="What is the exit load for Bandhan Large Cap Growth Direct Plan?">What is the exit load for Bandhan Large Cap Growth Direct Plan?</button>
+        </div>
+      </div>
+
+      <div class="ask-row">
+        <label class="sr-only" for="question">Ask a factual question about mutual funds</label>
+        <input id="question" class="ask-input" type="text" placeholder="Ask a factual question about mutual funds..." aria-label="Ask a factual question about mutual funds" />
+        <button id="askBtn" class="ask-btn">Ask</button>
+        <div id="loading" class="spinner" role="status" aria-live="polite" aria-label="Loading" hidden></div>
+      </div>
+
+      <section id="response" class="response-box" hidden>
+        <div id="responseText" class="response-text"></div>
+        <div class="meta">
+          <a id="respSourceLink" href="#" target="_blank" rel="noopener noreferrer" class="link">Source</a>
+          <span class="dot">•</span>
+          <span id="respLastUpdated"></span>
+        </div>
+      </section>
+    </section>
+
+    <section class="recent" aria-label="Recent questions" hidden>
+      <h2 class="recent__title">Recent</h2>
+      <div id="recentList" class="recent__chips"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
+
